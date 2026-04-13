@@ -1,0 +1,18 @@
+[
+  {
+    "_id": { "$oid": "6611c580d2d6172561add970" },
+    "name": "Main Courses"
+  },
+  {
+    "_id": { "$oid": "6611c580d2d6172561add971" },
+    "name": "Appetizers"
+  },
+  {
+    "_id": { "$oid": "6611c580d2d6172561add972" },
+    "name": "Desserts"
+  },
+  {
+    "_id": { "$oid": "6611c580d2d6172561add973" },
+    "name": "Beverages"
+  }
+]

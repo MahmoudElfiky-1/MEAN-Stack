@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Crispy Calamari Rings",
+    "price": 12.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Lightly battered wild-caught squid served with a side of spicy marinara.",
+    "quantity": 40
+  },
+  {
+    "name": "Buffalo Cauliflower Wings",
+    "price": 9.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1626074353765-517a681e40be?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Crispy cauliflower florets tossed in zesty buffalo sauce with blue cheese dip.",
+    "quantity": 60
+  },
+  {
+    "name": "Garlic Butter Shrimp",
+    "price": 14.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1559737558-2f5a35f4523b?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Sautéed jumbo shrimp in a rich lemon garlic butter sauce with fresh parsley.",
+    "quantity": 35
+  },
+  {
+    "name": "Loaded Potato Skins",
+    "price": 10.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1603048588665-791ca8aea617?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Crispy potato shells filled with melted cheddar, beef bacon bits, and chives.",
+    "quantity": 50
+  },
+  {
+    "name": "Spinach Artichoke Dip",
+    "price": 11.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1576021134070-df8573298ec4?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Creamy blend of spinach, artichokes, and three cheeses served with warm tortilla chips.",
+    "quantity": 45
+  },
+  {
+    "name": "Honey Sriracha Wings",
+    "price": 13.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1527477396000-e27163b481c2?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Crispy chicken wings glazed in a perfect balance of sweet honey and spicy sriracha.",
+    "quantity": 100
+  },
+  {
+    "name": "Classic Tomato Bruschetta",
+    "price": 8.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1572656631137-7935297eff55?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Toasted ciabatta topped with diced tomatoes, fresh basil, garlic, and balsamic glaze.",
+    "quantity": 70
+  },
+  {
+    "name": "Mozzarella Stuffed Sticks",
+    "price": 9.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1531749956467-020a61828a8d?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Golden-brown breaded mozzarella sticks served with a tangy herb marinara sauce.",
+    "quantity": 80
+  },
+  {
+    "name": "Caprese Skewers",
+    "price": 10.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Fresh mozzarella pearls, cherry tomatoes, and basil leaves drizzled with pesto.",
+    "quantity": 55
+  },
+  {
+    "name": "Truffle Parmesan Fries",
+    "price": 7.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1630384066242-1772182027e7?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Hand-cut fries tossed in truffle oil and freshly grated aged parmesan cheese.",
+    "quantity": 120
+  },
+  {
+    "name": "Mini Wagyu Sliders",
+    "price": 15.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1550317138-10000687ad32?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Bite-sized wagyu beef burgers with caramelized onions and truffle mayo.",
+    "quantity": 30
+  },
+  {
+    "name": "Chicken Satay Skewers",
+    "price": 12.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97b" },
+    "image": ["https://images.unsplash.com/photo-1603333388827-89039019623e?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Grilled marinated chicken skewers served with a creamy peanut dipping sauce.",
+    "quantity": 40
+  }
+]

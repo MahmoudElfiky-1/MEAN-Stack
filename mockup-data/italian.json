@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Fettuccine Alfredo",
+    "price": 16.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1645112481339-35903ac671b0?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Rich and creamy parmesan butter sauce tossed with handmade fettuccine pasta.",
+    "quantity": 40
+  },
+  {
+    "name": "Spaghetti Bolognese",
+    "price": 15.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1622973536968-3ead9e780960?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Traditional slow-cooked beef and tomato ragu served over al dente spaghetti.",
+    "quantity": 60
+  },
+  {
+    "name": "Classic Lasagna",
+    "price": 18.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1574894709920-11b28e7367e3?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Layers of pasta, Bolognese sauce, béchamel, and melted mozzarella cheese.",
+    "quantity": 30
+  },
+  {
+    "name": "Penne alla Arrabbiata",
+    "price": 14.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1595295333158-4742f28fbd85?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "A spicy tomato sauce with garlic and dried red chili peppers over penne pasta.",
+    "quantity": 55
+  },
+  {
+    "name": "Shrimp Scampi Pasta",
+    "price": 21.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1633964913295-ceb4c72610f9?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Jumbo shrimp sautéed in white wine, garlic, and butter over linguine.",
+    "quantity": 25
+  },
+  {
+    "name": "Mushroom Risotto",
+    "price": 19.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1476124369491-e7addf5db371?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Creamy Arborio rice slowly cooked with wild mushrooms and truffle oil.",
+    "quantity": 20
+  },
+  {
+    "name": "Chicken Parmigiana",
+    "price": 17.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1632778149975-420e0e75ee6d?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Breaded chicken breast topped with marinara sauce and melted mozzarella.",
+    "quantity": 45
+  },
+  {
+    "name": "Pesto Genovese",
+    "price": 15.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1473093226795-af9932fe5856?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Fresh basil, pine nuts, and parmesan pesto sauce served with trofie pasta.",
+    "quantity": 50
+  },
+  {
+    "name": "Eggplant Parmigiana",
+    "price": 14.50,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1625938146369-adc83368bca5?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Sliced eggplant layered with tomato sauce, basil, and aged parmesan.",
+    "quantity": 35
+  },
+  {
+    "name": "Seafood Linguine",
+    "price": 24.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1563379926898-05f4575a45d8?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "A bounty of mussels, clams, and shrimp in a light tomato and herb broth.",
+    "quantity": 15
+  },
+  {
+    "name": "Gnocchi alla Sorrentina",
+    "price": 16.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Soft potato dumplings baked with tomato sauce and fresh mozzarella.",
+    "quantity": 40
+  },
+  {
+    "name": "Pasta Carbonara",
+    "price": 17.00,
+    "subcategoryId": { "$oid": "6611c590d2d6172561add97a" },
+    "image": ["https://images.unsplash.com/photo-1612874742237-6526221588e3?q=80&w=800&auto=format&fit=crop"],
+    "sizes": ["small", "medium", "large"],
+    "description": "Creamy sauce made with eggs, pecorino romano, and crispy pancetta.",
+    "quantity": 50
+  }
+]
